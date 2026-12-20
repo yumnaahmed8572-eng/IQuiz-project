@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IQuiz | Results</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <a href="index.html" class="logo">IQuiz</a>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="quiz.html">IQ Quiz</a></li>
+      <li><a href="results.html" class="active">Results</a></li>
+      <li><a href="how-it-works.html">How It Works</a></li>
+      <li><a href="brain-tips.html">Brain Tips</a></li>
+      <li><a href="about.html">About</a></li>
+    </ul>
+  </nav>
+
+  <div class="container">
+    <div class="hero">
+      <p>Your Estimated IQuiz Score</p>
+      <h1 id="scoreDisplay" style="font-size: 3rem;">115</h1>
+      <p id="detailDisplay">Sample Preview: You answered 3 out of 5 questions correctly.</p>
+      <a href="quiz.html" class="btn">Retake Quiz</a>
+    </div>
+
+    <div class="card">
+      <h2>What Your Score Means</h2>
+      <p id="feedbackText">Take the quiz to generate your personalized feedback, or check how scoring works below.</p>
+      <a href="how-it-works.html" class="btn">See Scoring Guide</a>
+    </div>
+  </div>
+
+  <footer>IQuiz &bull; Applications of ICT Group Project</footer>
+
+  <script>
+    const savedScore = localStorage.getItem("iquizScore");
+    const savedCorrect = localStorage.getItem("iquizCorrect");
+
+    if (savedScore !== null && savedCorrect !== null) {
+      document.getElementById("scoreDisplay").textContent = savedScore;
+      document.getElementById("detailDisplay").textContent =
+        `You answered ${savedCorrect} out of 5 questions correctly.`;
+
+      const c = Number(savedCorrect);
+      const feedback = document.getElementById("feedbackText");
+      if (c >= 4) {
+        feedback.textContent = "Great job! You showed strong accuracy across number patterns, analogies, and logical deduction.";
+      } else if (c >= 2) {
+        feedback.textContent = "Solid reasoning! Try the warm-up puzzles on the Brain Tips page to sharpen tricky logic questions.";
+      } else {
+        feedback.textContent = "Good warm-up run! Visit Brain Tips for quick examples, then retake the quiz whenever you're ready.";
+      }
+    }
+  </script>
+</body>
+</html>
