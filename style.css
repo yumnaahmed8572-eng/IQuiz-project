@@ -1,0 +1,36 @@
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Arial, sans-serif; }
+body { background: #f1f5f9; color: #1e293b; line-height: 1.6; }
+
+/* Navigation Bar */
+nav { background: #0f172a; padding: 15px 8%; display: flex; justify-content: space-between; align-items: center; }
+nav .logo { color: #38bdf8; font-size: 1.4rem; font-weight: bold; text-decoration: none; }
+nav ul { list-style: none; display: flex; gap: 18px; flex-wrap: wrap; }
+nav a { color: #e2e8f0; text-decoration: none; font-size: 0.95rem; font-weight: 600; }
+nav a:hover, nav a.active { color: #38bdf8; }
+
+/* Main Container & Cards */
+.container { max-width: 900px; margin: 35px auto; padding: 0 20px; }
+.hero { background: linear-gradient(135deg, #0f172a, #312e81); color: #ffffff; padding: 45px 35px; border-radius: 14px; text-align: center; margin-bottom: 25px; }
+.hero h1 { margin-bottom: 10px; font-size: 2rem; }
+.hero p { color: #e2e8f0; max-width: 600px; margin: 0 auto 15px; }
+.card { background: #ffffff; padding: 25px; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.06); margin-bottom: 20px; }
+.card h1, .card h2, .card h3 { color: #0f172a; margin-bottom: 10px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px; }
+
+/* Buttons, Forms & Interactive Elements */
+.btn { display: inline-block; background: #0d9488; color: #ffffff; padding: 11px 22px; border-radius: 8px; text-decoration: none; border: none; cursor: pointer; font-size: 1rem; font-weight: bold; margin-top: 12px; }
+.btn:hover { background: #0f766e; }
+.option { display: block; padding: 11px 14px; margin: 8px 0 16px; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px; cursor: pointer; }
+.option:hover { border-color: #0d9488; background: #f0fdfa; }
+
+/* Tables, Lists & Notes */
+table { width: 100%; border-collapse: collapse; margin-top: 12px; }
+th, td { border: 1px solid #cbd5e1; padding: 10px 12px; text-align: left; }
+th { background: #1e293b; color: #ffffff; }
+ol, ul { margin-left: 20px; margin-top: 8px; }
+li { margin-bottom: 6px; }
+details { background: #f8fafc; padding: 12px 15px; border-radius: 8px; border: 1px solid #cbd5e1; margin: 10px 0 18px; }
+summary { cursor: pointer; font-weight: bold; color: #0f766e; }
+.note { background: #fef3c7; border-left: 4px solid #d97706; padding: 14px 18px; border-radius: 6px; margin-top: 10px; }
+
+footer { text-align: center; padding: 20px; color: #64748b; font-size: 0.9rem; }
